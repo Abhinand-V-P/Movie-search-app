@@ -1,0 +1,11 @@
+.container{
+    width: 90%;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    gap: 1rem;
+}

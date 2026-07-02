@@ -1,0 +1,22 @@
+.container{
+    width: 90%;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    color: #fff;
+    gap: 0.8rem;
+}
+.container p{
+    color: #4e5f76;
+}
+.msgToUser{
+    border: 2px dashed #A78BFA;
+    padding: 1rem;
+    border-radius: 0.5rem;
+}
+.msgToUser span{
+    color: #8B5CF6;
+}

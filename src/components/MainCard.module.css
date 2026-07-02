@@ -1,0 +1,65 @@
+.container{
+    width: 90%;
+    padding: 1rem;
+    background-color: #1F2937;
+    padding: 0.6rem;
+    border-radius: 0.4rem;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+.imgSection{
+    width: 100%;
+    max-width: 350px;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.imgSection img{
+    width: 100%;
+    aspect-ratio: 2/3;
+    object-fit: cover;
+}
+.detailSection{
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    flex: 1;    
+}
+.detailSection h2{
+    font-size: xx-large;
+}
+.detailSection span{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+.detailSection span p{
+    border: 1px solid #374151;
+    padding: 0.3rem 0.6rem;
+    border-radius: 0.4rem;
+}
+.detailSection span b{
+    font-size: 1rem;
+}
+.detailSection span .starSym{
+    color: #ffd43b
+}
+.plot{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+.plotTitle{
+    color: #8B5CF6;
+}
+.casting div{
+    display: flex;
+    gap: 0.5rem;
+}
+.casting span{
+    color: #8B5CF6;
+}

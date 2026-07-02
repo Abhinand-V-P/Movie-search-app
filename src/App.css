@@ -1,0 +1,13 @@
+.mainSection{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2.5rem 0;
+}
+.searchMsg{
+    color: #fff;
+}
+.loading{
+    color: #fff;
+}
